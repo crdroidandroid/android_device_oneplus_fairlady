@@ -24,6 +24,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     init.oplus.fairlady.rc
 
+# Fingerprint
+TARGET_HAS_UDFPS := true
+
 # Keymint
 PRODUCT_PACKAGES += \
     android.hardware.security.keymint3-service.strongbox.nxp \
